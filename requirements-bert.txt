@@ -1,0 +1,4 @@
+transformers>=4.50,<5.0
+datasets>=3.0,<4.0
+accelerate>=1.0,<2.0
+torch>=2.2
